@@ -1,0 +1,39 @@
+==========================================================================
+           BÁO CÁO KẾT QUẢ PHÂN TÍCH PHẦN TỬ HỮU HẠN (3D SPACE FRAME)       
+==========================================================================
+Thời gian xuất báo cáo : 2026-12-03 07:53:47
+File hình học đầu vào  : Eiffel_Tower_CATIA_Ready.step
+Quy mô lưới phần tử    : 566 nút | 1692 phần tử dầm 3D (6 DOF/nút)
+
+1. THÔNG SỐ VẬT LIỆU & TIẾT DIỆN MẶT CẮT
+   - Mô-đun đàn hồi (E)        : 210000.0 MPa
+   - Hệ số Poisson (nu)        : 0.30
+   - Giới hạn chảy vật liệu    : 235.0 MPa
+   - Tiết diện ống tròn (CHS)  : D = 20.0 mm, t = 2.0 mm
+   - Diện tích mặt cắt (A)     : 113.10 mm^2
+   - Mô-men quán tính (I)      : 4636.99 mm^4
+   - Tổng khối lượng kết cấu   : 212.14 kg (Trọng lượng = 2081.09 N)
+
+2. TẢI TRỌNG & ĐIỀU KIỆN BIÊN
+   - Ngàm cứng chân đế (Z_min) : 16 nút khóa 6 bậc tự do
+   - Lực ngang đặt tại đỉnh    : Fx = 1000.00 N tại Nút #249
+   - Trọng lượng bản thân      : Phân bố đều theo phương -Z (g = 9.81 m/s^2)
+
+3. TÓM TẮT KẾT QUẢ CHUYỂN VỊ SAU BIẾN DẠNG
+   - Chuyển vị tổng hợp lớn nhất : 1.4275 mm (tại Nút #249)
+   - Thành phần chuyển vị tại nút này: Ux = 1.4275 mm | Uy = 0.0000 mm | Uz = -0.0059 mm
+   - Tọa độ ban đầu (X0, Y0, Z0) : (0.00, 0.00, 3000.00) mm
+   - Tọa độ sau biến dạng (X', Y', Z'): (1.43, 0.00, 2999.99) mm
+
+4. TÓM TẮT NỘI LỰC & KIỂM TRA BỀN
+   - Ứng suất kéo dọc trục lớn nhất : +19.39 MPa (Phần tử #199: Nút #211 -> #215)
+   - Ứng suất nén dọc trục lớn nhất : -20.07 MPa (Phần tử #197: Nút #209 -> #213)
+   - Ứng suất tổng hợp cực đại      : 23.22 MPa (Phần tử #177: Nút #179 -> #193)
+   - Hệ số an toàn nhỏ nhất (SF)   : 10.12
+   - Đánh giá kết cấu               : ĐẠT ĐIỀU KIỆN BỀN
+
+5. TỔNG PHẢN LỰC LIÊN KẾT TẠI CHÂN ĐẾ (KIỂM TRA CÂN BẰNG TĨNH HỌC)
+   - Tổng phản lực ngang Sum(Rx) : -1000.00 N
+   - Tổng phản lực ngang Sum(Ry) : -0.00 N
+   - Tổng phản lực đứng  Sum(Rz) : +2081.09 N
+==========================================================================
